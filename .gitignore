@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Documents (don't commit user documents)
+documents/
+*.pdf
+*.txt
+
+# Vector stores (can be large)
+vector_store/
+my_vector_store/
+*.faiss
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+qa_results.json
+
+# Logs
+*.log
+
+# Environment variables (IMPORTANT!)
+.env
+.env.local
